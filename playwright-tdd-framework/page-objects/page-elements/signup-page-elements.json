@@ -1,0 +1,6 @@
+{
+    "signupText":"//span[@class='login-question']",
+    "SignupPageButton":"//crt-button[@class='sign-up-button']",
+    "SignuppageHeader":"",
+    ""
+}
